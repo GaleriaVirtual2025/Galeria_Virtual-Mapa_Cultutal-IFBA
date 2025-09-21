@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 40
+  m_EditorClassIdentifier: 
+  pieceSOTema: "PARA AL\xC9M DO MOVIMENTO, UMA FILOSOFIA (AFROBRASILEIRA) DE VIDA"
+  pieceSODetalhes: "Imagem de roda de capoeira em evento no Forte da Capoeira. \u201C[...]
+    a capoeira que \xE9 um dos principais movimentos hist\xF3ricos. [...] eu fa\xE7o
+    capoeira e pra mim ela \xE9 uma arte, filosofia e um estilo de vida\u201D, disse
+    um estudante durante a fase de testes da galeria."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

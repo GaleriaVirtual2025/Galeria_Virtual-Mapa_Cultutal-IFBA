@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: imagem K
+  m_EditorClassIdentifier: 
+  pieceSOTema: O APRENDER CONSTANTE QUE CONSIDERA NOVOS OLHARES
+  pieceSODetalhes: "Fotografia feita pela equipe Mapa Cultural do Professor Juraci
+    Tavares no Espa\xE7o de Humanidades Ossos 21. \u201CAprender, pra mim, \xE9 uma
+    pergunta permanente\u201D - N\xEAgo Bispo. Professor por um longo per\xEDodo
+    do IFBA - Campus Salvador, Juraci, idealizador do espa\xE7o, tem suas produ\xE7\xF5es
+    embasadas em seu olhar acad\xEAmico e sua milit\xE2ncia humana, para al\xE9m
+    dos movimentos socioculturais que participa. Esse espa\xE7o nasceu com o objetivo
+    de colaborar com a prepara\xE7\xE3o da juventude negra e de pessoas de baixa
+    renda, surgindo na casa de Juraci e de sua companheira Elizabeth, para cumprir
+    essa miss\xE3o sociocultural."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

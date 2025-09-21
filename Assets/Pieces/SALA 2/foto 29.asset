@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 29
+  m_EditorClassIdentifier: 
+  pieceSOTema: "EU SOU PORQUE N\xD3S SOMOS, ISSO \xC9 UBUNTU"
+  pieceSODetalhes: "Detalhe da obra Crispina e Crispiana, 2019, t\xE9cnica mista
+    s/ tela, 30x30cm, da artista M\xE1rcia Abreu. A tela reflete a irmandade e a
+    ancestralidade ligada a ela. \u201CN\xF3s/ Eu e tu/ Somos uma s\xF3 voz/ Somos
+    \"bantu\"/ Entre todos, diversos/ Se sozinhos diminutos/ Somos controversos/
+    De v\xE1rios atributos\u201D - Poema de Luciano Spagnol."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

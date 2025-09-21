@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: julho 4
+  m_EditorClassIdentifier: 
+  pieceSOTema: SUJEITOS CONSTROEM A LUTA COLETIVA
+  pieceSODetalhes: "Imagem da manifesta\xE7\xE3o cultural do desfile de 2 de Julho
+    do ano de 2022. Representativo de uma cidadania popular, num movimento de manifesta\xE7\xE3o
+    se utilizando do espa\xE7o para denunciar problem\xE1ticas e fomentar movimentos
+    sociais. A faixa do movimento CEN - Coletivo de Entidades Negras e do MSTS -
+    Movimento dos Trabalhadores Sem Teto faz rela\xE7\xE3o a Ocupa\xE7\xE3o Recanto
+    da Vit\xF3ria, presente no bairro Areia Branca, que abriga cerca de 190 fam\xEDlias
+    h\xE1 mais de 5 anos, segundo dados de 2023, e que lutam pelo direito \xE0 moradia."
+  pieceSOBairro: Lapinha

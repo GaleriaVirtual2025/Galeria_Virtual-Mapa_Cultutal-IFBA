@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 57
+  m_EditorClassIdentifier: 
+  pieceSOTema: "ESPA\xC7O ENCANTADO: CARREGO NAS M\xC3OS O MEU SABER"
+  pieceSODetalhes: "Fotografia de serigrafia disposta em uma mesa com diferentes
+    elementos simb\xF3licos (altar). Na serigrafia se destaca a imagem de Fl\xE1vio
+    Oliveira's que faleceu v\xEDtima da covid em 2021. Personagem importante no cen\xE1rio
+    art\xEDstico e cultural da cidade - artista pl\xE1stico, designer, grafiteiro,
+    ilustrador, agitador cultural, integrante fundador do bloco carnavalesco DHJA8
+    e do bloco Urso da Meia Noite, fundador do Ateli\xEA de Of\xEDcios e da Sociedade
+    da Prensa."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

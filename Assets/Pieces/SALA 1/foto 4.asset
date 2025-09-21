@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 4
+  m_EditorClassIdentifier: 
+  pieceSOTema: "VIVA, VIVA, PORQUE TODAS AS VIDAS S\xC3O NECESS\xC1RIAS (N\xEAgo
+    Bispo)"
+  pieceSODetalhes: "Detalhe da obra \u201COLHAR\u201D, t\xE9cnica mista acr\xEDlica
+    e colagem sobre tela da professora, artista pl\xE1stica, escritora e mobilizadora
+    social Stael Kyanda. A artista traz, segundo seu relato, o profundo olhar de
+    Irm\xE3 Dulce e associa  palavras que fortalecem a ideia de resili\xEAncia. A
+    imagem \u201Cperpassa pela imagina\xE7\xE3o de entidade protetora subjetiva\u201D
+    (Kyanda)."
+  pieceSOBairro: Lapinha

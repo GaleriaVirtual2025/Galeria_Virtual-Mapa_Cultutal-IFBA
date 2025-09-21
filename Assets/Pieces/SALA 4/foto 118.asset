@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 118
+  m_EditorClassIdentifier: 
+  pieceSOTema: "UM FIO DE ESPERAN\xC7A, S\xD3 NO FINAL DO T\xDANEL?"
+  pieceSODetalhes: "Fotografia feita por aluno do IFBA Campus Salvador em aula de
+    campo do t\xFAnel da Igreja da Ordem Terceira do Carmo, um importante testemunho
+    da arte sacra e da hist\xF3ria religiosa da cidade. Constru\xEDda a partir de
+    1788, destaca-se por sua fachada rococ\xF3 e seu interior com sacristia ricamente
+    ornamentada, catacumbas e uma antiga senzala, onde pessoas escravizadas eram
+    acolhidas pelos carmelitas."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

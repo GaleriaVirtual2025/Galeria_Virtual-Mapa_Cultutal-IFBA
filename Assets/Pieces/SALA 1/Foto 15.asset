@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: Foto 15
+  m_EditorClassIdentifier: 
+  pieceSOTema: "O NOSSO PAPEL FAZEMOS HISTORICAMENTE: PRESERVAMOS, COMPARTILHAMOS,
+    CONFLU\xCDMOS (N\xCAGO BISPO)"
+  pieceSODetalhes: "Fotografia do professor e pesquisador do IFBA - Campus Salvador,
+    Pablo Pavdos, 2013. A cena capturada pelas lentes do  fot\xF3grafo \xE9 um momento
+    singular da sa\xEDda do Bloco Rodante que, desde 2008, prop\xF5e um carnaval
+    que construa atitudes de paz, solidariedade e v\xEDnculos."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

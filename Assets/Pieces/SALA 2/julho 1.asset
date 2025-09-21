@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: julho 1
+  m_EditorClassIdentifier: 
+  pieceSOTema: "MEM\xD3RIA VIVA, LUTA INCESSANTE"
+  pieceSODetalhes: "Imagem da manifesta\xE7\xE3o cultural do desfile de 2 de Julho
+    do ano de 2022. Momento que o cortejo passa em frente ao CEN Milton Santos, com
+    um p\xFAblico diverso e as bandeiras do Brasil e da Bahia est\xE3o hasteadas.
+    O desfile do 2 de Julho comemora a independ\xEAncia da Bahia e \xE9 um momento
+    de resist\xEAncia de diversos grupos e de toda popula\xE7\xE3o, uma festa do
+    povo, onde se celebram as lutas e conquistas de direitos. \u201CCom tiranos n\xE3o
+    combinam brasileiros cora\xE7\xF5es\u201D - Hino oficial da Bahia."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

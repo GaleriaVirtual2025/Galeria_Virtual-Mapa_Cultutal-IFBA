@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: "pavilh\xE3o"
+  m_EditorClassIdentifier: 
+  pieceSOTema: '"TRIUNFO DOS CABLOCOS"'
+  pieceSODetalhes: "Imagem da Cabocla no Memorial 2 de Julho localizado na Lapinha,
+    enquadrada em moldura de vidro com desenhos relacionados ao pr\xF3prio desfile
+    do 2 de Julho e seus escritos. Segundo Ordep Serra, a Cabocla representa Catarina
+    Paragua\xE7u, empunhando a bandeira nacional em sua m\xE3o esquerda e segurando,
+    \xE0 direita, uma fl\xE2mula. \u201CO resultado final \xE9 que hoje os s\xEDmbolos
+    da liberdade cultuados no Dois de Julho formam um par: o Caboclo e a Cabocla\u201D,
+    diz o autor.    (Texto de refer\xEAncia: SERRA, O. Triunfo dos caboclos. In:
+    CARVALHO, MR., and CARVALHO, AM., org. \xCDndios e caboclos: a hist\xF3ria recontada
+    [online]. Salvador: EDUFBA, 2012, pp. 55-77. ISBN 978-85-232- 1208-7)."
+  pieceSOBairro: Lapinha

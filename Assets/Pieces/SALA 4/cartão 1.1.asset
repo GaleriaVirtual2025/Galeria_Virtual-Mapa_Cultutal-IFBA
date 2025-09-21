@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: "cart\xE3o 1.1"
+  m_EditorClassIdentifier: 
+  pieceSOTema: "ESPERAN\xC7A QUE MORA NOS RECOME\xC7OS"
+  pieceSODetalhes: "Fotografia de cart\xE3o de natal confeccionado por Magno Neves
+    numa oficina ministrada pela equipe do Mapa Cultural no contexto do projeto Levanta-te
+    e Anda. O texto do cart\xE3o diz: \u201CUm casa/ saude/ um dia terei mihia propra
+    casa\u201D, considerando erros de ortografia e no centro uma imagem que reflete
+    as p\xE9ssimas condi\xE7\xF5es de moradia presente na realidade de milhares de
+    pessoas. \"Quando n\xF3s falamos tagarelando e escrevemos mal ortografado, [...]
+    n\xE3o \xE9 porque estamos errando, \xE9 porque n\xE3o fomos colonizados\" (N\xEAgo
+    Bispo)."
+  pieceSOBairro: Lapinha

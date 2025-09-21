@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: trompas
+  m_EditorClassIdentifier: 
+  pieceSOTema: "SABER ORG\xC2NICO, INTERPRETE ISSO AI\u2026"
+  pieceSODetalhes: "Fotografia do portf\xF3lio da artista pl\xE1stica  M\xE1rcia
+    Abreu. \u201CTROMPAS\u201D. Bordado e tingimento - 60 X 60 cm, 2019."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: teto sala 4
+  m_EditorClassIdentifier: 
+  pieceSOTema: O PODER DA FELICIDADE
+  pieceSODetalhes: "O morador do Barbalho, Alberto Carlos Santos Costa, nascido e
+    criado no bairro, em entrevista a equipe do Mapa cultural, no Buteco do Taco.
+    Questionado se gosta de morar no bairro respondeu: \"Daqui s\xF3 pra eternidade\"."
+  pieceSOBairro: Barbalho

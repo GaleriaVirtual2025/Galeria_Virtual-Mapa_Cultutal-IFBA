@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 34
+  m_EditorClassIdentifier: 
+  pieceSOTema: "RESIST\xCANCIA \xC9 PRESERVAR O SABER DOS NOSSOS ANCESTRAIS"
+  pieceSODetalhes: "Detalhe da parede na Escola de Capoeira Angola da Bahia do Mestre
+    Boca Rica dentro do Forte da Capoeira, parte das imagens laterais menores levam
+    seu rosto. Mestre Boca Rica \xE9 muito respeitado e conhecido mundialmente por
+    suas habilidades de canto, ele mant\xE9m viva a tradi\xE7\xE3o da afina\xE7\xE3o
+    baixa dos berimbaus, como os antigos e domina diversos toques. Segue ativo nas
+    rodas, independentemente da idade, e \xE9 inspirado por Mestres Pastinha, Mestre
+    Waldemar da Paix\xE3o e Mestre Bimba. Sendo amplamente reconhecido e j\xE1 tendo
+    rodado diferentes pa\xEDses, \xE9 uma forte personalidade que preserva o saber
+    dos que vieram antes dele."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

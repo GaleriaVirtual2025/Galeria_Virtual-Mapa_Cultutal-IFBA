@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: "foto 24 casar\xE3o"
+  m_EditorClassIdentifier: 
+  pieceSOTema: "DIREITO AO PERTENCIMENTO, AO CUIDADO E A CONSERVA\xC7\xC3O"
+  pieceSODetalhes: "Detalhe de dois sobrados germinados em azulejaria, n\xBA 131/133,
+    parte do conjunto arquitet\xF4nico da Ladeira da Soledade, tombado como Patrim\xF4nio
+    Cultural. No quintal desses sobrados encontra-se a Avenida Lourdes da Soledade."
+  pieceSOBairro: Lapinha

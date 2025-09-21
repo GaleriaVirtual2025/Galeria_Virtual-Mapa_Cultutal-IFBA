@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: levanta-te e anda
+  m_EditorClassIdentifier: 
+  pieceSOTema: ESTAMOS LEVANTANDO UNS AOS OUTROS?
+  pieceSODetalhes: "Imagem de oficina ministrada no Projeto Levanta-te e Anda. O
+    Projeto \xE9 um centro de conviv\xEAncia diurno em Salvador que atende pessoas
+    em situa\xE7\xE3o de rua, oferecendo servi\xE7os como banho, cuidados de higiene,
+    lavagem de roupas, corte de cabelo, al\xE9m de refei\xE7\xF5es e atividades motivacionais.
+    O objetivo \xE9 promover a inclus\xE3o social e auxiliar no resgate da dignidade
+    desses indiv\xEDduos."
+  pieceSOBairro: Lapinha

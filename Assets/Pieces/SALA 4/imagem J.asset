@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: imagem J
+  m_EditorClassIdentifier: 
+  pieceSOTema: QUE REALIDADES ESTAMOS ESCOLHENDO CONSTRUIR?
+  pieceSODetalhes: "Imagem do artista pl\xE1stico e miniaturista Leo Furtado junto
+    de uma de suas obras dentro do contexto do Forte do Barbalho, que abriga diferentes
+    artistas. \u201CTodos n\xF3s somos educados de uma maneira muito torta acerca
+    do outro. O que a gente pode fazer \xE9 admitir que estamos em obras e ir corrigindo
+    isso.\u201D - Emicida."
+  pieceSOBairro: Barbalho

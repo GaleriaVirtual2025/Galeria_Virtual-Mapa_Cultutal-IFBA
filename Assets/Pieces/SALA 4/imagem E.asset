@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: imagem E
+  m_EditorClassIdentifier: 
+  pieceSOTema: UM SORRISO QUE GUARDA SABEDORIA
+  pieceSODetalhes: "Fotografia de duas senhoras moradoras do bairro do Santo Ant\xF4nio.
+    Dona L\xFAcia Borges (senhora com m\xE1scara \xE0 direita) declarou em entrevista
+    a equipe do Mapa Cultural um grande amor pelo bairro que a faz n\xE3o querer
+    sair de l\xE1, e n\xE3o o trocaria por nenhum outro bairro, al\xE9m de uma vida
+    de hist\xF3rias, \u201Cn\xE3o me tire do Santo Ant\xF4nio\u201D, ela diz."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

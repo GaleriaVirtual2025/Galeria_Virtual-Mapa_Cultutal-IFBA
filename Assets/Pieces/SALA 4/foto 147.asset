@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 147
+  m_EditorClassIdentifier: 
+  pieceSOTema: ENTRE FINITUDES E PERSPECTIVAS
+  pieceSODetalhes: "Detalhe de grafite da Travessa Jos\xE9 Bahia (Beco do Z\xE9).
+    O grafite presente na imagem apresenta duas figuras centrais que dialogam por
+    meio do contraste e da simbologia. \xC0 esquerda, uma figura com forma humana
+    e tra\xE7os femininos parece derreter, tendo no topo da cabe\xE7a o in\xEDcio
+    de uma vela acesa e segurando uma caveira, remetendo \xE0 efemeridade da vida
+    e \xE0 presen\xE7a constante da morte. \xC0 direita, apenas os olhos de um rosto
+    s\xE3o vis\xEDveis entre folhas, sugerindo aquilo que se oculta, mas que permanece
+    presente e observador. A caveira, como elemento simb\xF3lico, refor\xE7a sua
+    natureza com m\xFAltiplos significados: tradicionalmente associada \xE0 morte
+    e \xE0 fragilidade da vida, tamb\xE9m pode representar transforma\xE7\xE3o, renascimento,
+    alerta de perigo, resist\xEAncia cultural e conex\xE3o com o plano espiritual,
+    a depender do contexto."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

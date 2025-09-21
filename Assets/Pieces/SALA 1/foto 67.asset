@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: foto 67
+  m_EditorClassIdentifier: 
+  pieceSOTema: "VIDA COTIDIANA E SUAS (N\xC3O) SUTILEZAS"
+  pieceSODetalhes: "Festa do 2 de Julho,2022, um momento de cidadania popular. O
+    cortejo sai da Lapinha, percorre ruas do Barbalho, Santo Ant\xF4nio\u2026 Em
+    um trecho do percurso: a crian\xE7a, o trabalho e o seu repique."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: teto sala 2
+  m_EditorClassIdentifier: 
+  pieceSOTema: REORGANIZAR E RESISITIR
+  pieceSODetalhes: "Capoeiristas do Capoeira Morada dos Bambas, Grupo Regional no
+    Forte da Capoeira, em momento de roda. O mestre Moraes, da capoeira Angola, fala
+    da roda como um elemento da organiza\xE7\xE3o e percep\xE7\xE3o dos sentidos."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

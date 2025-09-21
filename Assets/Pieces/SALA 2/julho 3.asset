@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: julho 3
+  m_EditorClassIdentifier: 
+  pieceSOTema: "SOZINHOS SOMOS S\xD3, JUNTOS SOMOS MAIS DE MIL"
+  pieceSODetalhes: "Imagem da manifesta\xE7\xE3o cultural do desfile de 2 de Julho
+    do ano de 2022. Momento de fomenta\xE7\xE3o de movimentos sociais e diversas
+    reivindica\xE7\xF5es e manifesta\xE7\xF5es. Com destaque para a bandeira do movimento
+    MSTS - Movimento dos Trabalhadores Sem Teto, que denuncia a necessidade do direito
+    \xE0 moradia."
+  pieceSOBairro: Lapinha

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: imagem B
+  m_EditorClassIdentifier: 
+  pieceSOTema: "CONSONANTES E DIVERGENTES, NO RETALHO DA VIDA, CADA UM TEM SEU ESPA\xC7O?"
+  pieceSODetalhes: "Fotografia de cortina/painel feita com diferentes esp\xE9cies
+    de plantas em um espa\xE7o colaborativo na Rua Direta do Santo Ant\xF4nio. \u201CRedescobri
+    um mundo que \xE9 meu, mas que n\xE3o pertence s\xF3 a mim. Ele \xE9 parte de
+    uma busca que todos devemos fazer, para compreendermos quem somos.\u201D - L\xE1zaro
+    Ramos."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ad82513b1e9674cbe1082b15668ea9, type: 3}
+  m_Name: imagem I
+  m_EditorClassIdentifier: 
+  pieceSOTema: PESSOAS FORMAM PESSOAS, PESSOAS MATAM PESSOAS
+  pieceSODetalhes: "Grafite do artista BrunoWiw, exposto na escadaria do Pa\xE7o.
+    Grafitado em homenagem a Moa do Katend\xEA, considerado um dos maiores mestres
+    de capoeira de Angola da Bahia. Al\xE9m de ter sido um educador e importante
+    ativista da cultura afro-brasileira, conhecido por sua dedica\xE7\xE3o \xE0 valoriza\xE7\xE3o
+    das tradi\xE7\xF5es negras, como a capoeira, o samba e o candombl\xE9. Em 2018,
+    foi brutalmente assassinado em Salvador ap\xF3s uma discuss\xE3o motivada por
+    diverg\xEAncias pol\xEDticas nas elei\xE7\xF5es presidenciais, tornando-se s\xEDmbolo
+    da intoler\xE2ncia pol\xEDtica e da crescente viol\xEAncia no Brasil."
+  pieceSOBairro: "Santo Ant\xF4nio Al\xE9m do Carmo"
